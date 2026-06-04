@@ -3,5 +3,8 @@ plugins {
 }
 
 repositories {
-    jcenter()
+    // jcenter() is EOL; replace with live repos.
+    mavenCentral()
+    google()
+    gradlePluginPortal()
 }
